@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run": "2026-12-26T19:54:19.201945+00:00",
+  "last_run": "2026-12-26T23:11:43.064781+00:00",
   "local_products": {},
   "priority_watchlist": {
     "https://www.target.com/p/moo/A-1008581387?nrtv_cid=m8z4oh9djl7y0&cpng=PTID3&afsrc=1&lnm=201333&afid=Howl&nrtv_cid=00d6nkvwqgtk0&clkid=3f7b1a2fNad3511f18e17c3c82042b587&TCID=AFL-3f7b1a2fNad3511f18e17c3c82042b587-376373": {
@@ -4776,6 +4776,14 @@
       "name": "Pok\u00e9mon Trading Card Game: Mega Evolution\u2014Ascended Heroes Mega Emboar ex Box",
       "price": null,
       "resolved_url": "https://www.target.com/p/moo/A-1008581387?nrtv_cid=m8z4oh9djl7y0&cpng=PTID3&afsrc=1&lnm=201333&afid=Howl&ref=tgt_adv_xasd0002&nrtv_cid=5zvt2byl7cgl0&clkid=5568509aNb19111f1aee4270053780b50&TCID=AFL-5568509aNb19111f1aee4270053780b50-376373",
+      "source_url": "https://howl.link/ggc1pk3oit7zn",
+      "status": "in_stock"
+    },
+    "https://www.target.com/p/moo/A-1008581387?nrtv_cid=m8z4oh9djl7y0&cpng=PTID3&afsrc=1&lnm=201333&afid=Howl&nrtv_cid=608rwsevqwvzz&clkid=0ba1ab6fN018111f29ca1914c5ada76b1&TCID=AFL-0ba1ab6fN018111f29ca1914c5ada76b1-376373": {
+      "last_checked": "2026-12-26T23:07:08.354396+00:00",
+      "name": "Pok\u00e9mon Trading Card Game: Mega Evolution\u2014Ascended Heroes Mega Emboar ex Box",
+      "price": null,
+      "resolved_url": "https://www.target.com/p/moo/A-1008581387?nrtv_cid=m8z4oh9djl7y0&cpng=PTID3&afsrc=1&lnm=201333&afid=Howl&ref=tgt_adv_xasd0002&nrtv_cid=608rwsevqwvzz&clkid=0ba1ab6fN018111f29ca1914c5ada76b1&TCID=AFL-0ba1ab6fN018111f29ca1914c5ada76b1-376373",
       "source_url": "https://howl.link/ggc1pk3oit7zn",
       "status": "in_stock"
     },
@@ -49683,6 +49691,14 @@
       "source_url": "https://howl.link/bw6mjaw832qzz",
       "status": "in_stock"
     },
+    "https://www.target.com/p/moo/A-95163305?nrtv_cid=brjbcenb4b6qv&cpng=PTID3&afsrc=1&lnm=201333&afid=Howl&nrtv_cid=s9ewp60kvwclt&clkid=0ba1ab6fN018111f29ca1914c5ada76b1&TCID=AFL-0ba1ab6fN018111f29ca1914c5ada76b1-376373": {
+      "last_checked": "2026-12-26T23:07:10.045042+00:00",
+      "name": "Pok\u00e9mon Trading Card Game: Mega Evolution\u2014Ascended Heroes Mega Meganium ex Box",
+      "price": null,
+      "resolved_url": "https://www.target.com/p/moo/A-95163305?nrtv_cid=brjbcenb4b6qv&cpng=PTID3&afsrc=1&lnm=201333&afid=Howl&ref=tgt_adv_xasd0002&nrtv_cid=s9ewp60kvwclt&clkid=0ba1ab6fN018111f29ca1914c5ada76b1&TCID=AFL-0ba1ab6fN018111f29ca1914c5ada76b1-376373",
+      "source_url": "https://howl.link/bw6mjaw832qzz",
+      "status": "in_stock"
+    },
     "https://www.target.com/p/moo/A-95163305?nrtv_cid=brjbcenb4b6qv&cpng=PTID3&afsrc=1&lnm=201333&afid=Howl&nrtv_cid=s9zpi4agz0ij7&clkid=1bf7b43aNa4ff11f182dab556dad746fc&TCID=AFL-1bf7b43aNa4ff11f182dab556dad746fc-376373": {
       "last_checked": "2026-08-31T05:45:12.187754+00:00",
       "name": "Pok\u00e9mon Trading Card Game: Mega Evolution\u2014Ascended Heroes Mega Meganium ex Box",
@@ -55924,7 +55940,7 @@
       "status": "in_stock"
     },
     "https://www.target.com/p/pok-233-mon-sv-8-5-prismatic-evolutions-super-premium-collection/-/A-1012055696": {
-      "last_checked": "2026-12-26T19:49:24.070243+00:00",
+      "last_checked": "2026-12-26T23:06:51.658646+00:00",
       "name": "Pok\u00e9mon SV 8.5 Prismatic Evolutions Super Premium Collection",
       "price": null,
       "resolved_url": "https://www.target.com/p/pok-233-mon-sv-8-5-prismatic-evolutions-super-premium-collection/-/A-1012055696",
@@ -55932,7 +55948,7 @@
       "status": "in_stock"
     },
     "https://www.target.com/p/pok-233-mon-trading-card-game-30th-celebration-elite-trainer-box/-/A-1010892076": {
-      "last_checked": "2026-12-26T19:49:26.387566+00:00",
+      "last_checked": "2026-12-26T23:06:54.246307+00:00",
       "name": "Pok\u00e9mon Trading Card Game: 30th Celebration Elite Trainer Box",
       "price": null,
       "resolved_url": "https://www.target.com/p/pok-233-mon-trading-card-game-30th-celebration-elite-trainer-box/-/A-1010892076",
@@ -55940,7 +55956,7 @@
       "status": "in_stock"
     },
     "https://www.target.com/p/pok-233-mon-trading-card-game-30th-celebration-sylveon-ex-box/-/A-1010892068": {
-      "last_checked": "2026-12-26T19:49:27.479218+00:00",
+      "last_checked": "2026-12-26T23:06:55.558930+00:00",
       "name": "Pok\u00e9mon Trading Card Game: 30th Celebration Sylveon ex Box",
       "price": null,
       "resolved_url": "https://www.target.com/p/pok-233-mon-trading-card-game-30th-celebration-sylveon-ex-box/-/A-1010892068",
@@ -55948,7 +55964,7 @@
       "status": "unknown"
     },
     "https://www.target.com/p/pok-233-mon-trading-card-game-30th-celebration-tech-sticker-collection-lucario-or-alolan-exeggutor-styles-may-vary/-/A-1010892078": {
-      "last_checked": "2026-12-26T19:49:25.263974+00:00",
+      "last_checked": "2026-12-26T23:06:52.930437+00:00",
       "name": "Pok\u00e9mon Trading Card Game: 30th Celebration Tech Sticker Collection (Lucario or Alolan Exeggutor)- Styles May Vary",
       "price": null,
       "resolved_url": "https://www.target.com/p/pok-233-mon-trading-card-game-30th-celebration-tech-sticker-collection-lucario-or-alolan-exeggutor-styles-may-vary/-/A-1010892078",
@@ -64922,6 +64938,14 @@
       "resolved_url": "https://www.target.com/p/zephyr/A-1010892065?nrtv_cid=c9e7e2xgc2keq&clkid=dad203d7Nafd411f197a1b5cdaae006a8&cpng=PTID3&TCID=AFL-dad203d7Nafd411f197a1b5cdaae006a8-376373&afsrc=1&lnm=201333&afid=Howl&ref=tgt_adv_xasd0002",
       "source_url": "https://howl.link/cbeplu5wxmz6w",
       "status": "in_stock"
+    },
+    "https://www.target.com/p/zephyr/A-1010892065?nrtv_cid=c9ywzthv9yo9x&clkid=0ba1ab6fN018111f29ca1914c5ada76b1&cpng=PTID3&TCID=AFL-0ba1ab6fN018111f29ca1914c5ada76b1-376373&afsrc=1&lnm=201333&afid=Howl": {
+      "last_checked": "2026-12-26T23:07:03.065959+00:00",
+      "name": "Pok\u00e9mon Trading Card Game: 30th Celebration Greninja ex Box",
+      "price": null,
+      "resolved_url": "https://www.target.com/p/zephyr/A-1010892065?nrtv_cid=c9ywzthv9yo9x&clkid=0ba1ab6fN018111f29ca1914c5ada76b1&cpng=PTID3&TCID=AFL-0ba1ab6fN018111f29ca1914c5ada76b1-376373&afsrc=1&lnm=201333&afid=Howl&ref=tgt_adv_xasd0002",
+      "source_url": "https://howl.link/cbeplu5wxmz6w",
+      "status": "unknown"
     },
     "https://www.target.com/p/zephyr/A-1010892065?nrtv_cid=ca218axn86lc0&clkid=4783b398Naef511f1822a4138563a9cb6&cpng=PTID3&TCID=AFL-4783b398Naef511f1822a4138563a9cb6-376373&afsrc=1&lnm=201333&afid=Howl": {
       "last_checked": "2026-09-12T21:59:57.621844+00:00",
@@ -100147,6 +100171,14 @@
       "source_url": "https://howl.link/qi8oes4322sux",
       "status": "in_stock"
     },
+    "https://www.target.com/p/zephyr/A-1010892069?nrtv_cid=kooqyprkdqesc&clkid=0ba1ab6fN018111f29ca1914c5ada76b1&cpng=PTID3&TCID=AFL-0ba1ab6fN018111f29ca1914c5ada76b1-376373&afsrc=1&lnm=201333&afid=Howl": {
+      "last_checked": "2026-12-26T23:07:06.381202+00:00",
+      "name": "Pokemon Trading Card Game: 30th Celebration Tin (Sylveon or Greninja)- Styles May Vary",
+      "price": null,
+      "resolved_url": "https://www.target.com/p/zephyr/A-1010892069?nrtv_cid=kooqyprkdqesc&clkid=0ba1ab6fN018111f29ca1914c5ada76b1&cpng=PTID3&TCID=AFL-0ba1ab6fN018111f29ca1914c5ada76b1-376373&afsrc=1&lnm=201333&afid=Howl&ref=tgt_adv_xasd0002",
+      "source_url": "https://howl.link/qi8oes4322sux",
+      "status": "in_stock"
+    },
     "https://www.target.com/p/zephyr/A-1010892069?nrtv_cid=kosjmnmoaykch&clkid=31d640abNae1f11f1a8f4d37f1d706d52&cpng=PTID3&TCID=AFL-31d640abNae1f11f1a8f4d37f1d706d52-376373&afsrc=1&lnm=201333&afid=Howl": {
       "last_checked": "2026-09-11T20:27:32.869044+00:00",
       "name": "Pokemon Trading Card Game: 30th Celebration Tin (Sylveon or Greninja)- Styles May Vary",
@@ -129651,6 +129683,14 @@
       "source_url": "https://howl.link/53go48dzfoe7i",
       "status": "in_stock"
     },
+    "https://www.target.com/p/zephyr/A-1010892070?nrtv_cid=n3hojmv041uh8&clkid=0ba1ab6fN018111f29ca1914c5ada76b1&cpng=PTID3&TCID=AFL-0ba1ab6fN018111f29ca1914c5ada76b1-376373&afsrc=1&lnm=201333&afid=Howl": {
+      "last_checked": "2026-12-26T23:07:04.817089+00:00",
+      "name": "Pok\u00e9mon Trading Card Game: 30th Celebration Knock Out Collection",
+      "price": null,
+      "resolved_url": "https://www.target.com/p/zephyr/A-1010892070?nrtv_cid=n3hojmv041uh8&clkid=0ba1ab6fN018111f29ca1914c5ada76b1&cpng=PTID3&TCID=AFL-0ba1ab6fN018111f29ca1914c5ada76b1-376373&afsrc=1&lnm=201333&afid=Howl&ref=tgt_adv_xasd0002",
+      "source_url": "https://howl.link/53go48dzfoe7i",
+      "status": "unknown"
+    },
     "https://www.target.com/p/zephyr/A-1010892070?nrtv_cid=n3mrxn6xk97id&clkid=f217f599Nac0b11f1937c35ca4876fc0b&cpng=PTID3&TCID=AFL-f217f599Nac0b11f1937c35ca4876fc0b-376373&afsrc=1&lnm=201333&afid=Howl": {
       "last_checked": "2026-09-09T05:04:40.120867+00:00",
       "name": "Pok\u00e9mon Trading Card Game: 30th Celebration Knock Out Collection",
@@ -146827,6 +146867,14 @@
       "source_url": "https://howl.link/6zz6jbrsf2lxj",
       "status": "in_stock"
     },
+    "https://www.target.com/p/zephyr/A-1010892071?nrtv_cid=j7n80bbqtvptq&clkid=0ba1ab6fN018111f29ca1914c5ada76b1&cpng=PTID3&TCID=AFL-0ba1ab6fN018111f29ca1914c5ada76b1-376373&afsrc=1&lnm=201333&afid=Howl": {
+      "last_checked": "2026-12-26T23:06:58.812430+00:00",
+      "name": "Pok\u00e9mon Trading Card Game: 30th Celebration Battle Deck\u2014Umbreon ex",
+      "price": null,
+      "resolved_url": "https://www.target.com/p/zephyr/A-1010892071?nrtv_cid=j7n80bbqtvptq&clkid=0ba1ab6fN018111f29ca1914c5ada76b1&cpng=PTID3&TCID=AFL-0ba1ab6fN018111f29ca1914c5ada76b1-376373&afsrc=1&lnm=201333&afid=Howl&ref=tgt_adv_xasd0002",
+      "source_url": "https://howl.link/6zz6jbrsf2lxj",
+      "status": "in_stock"
+    },
     "https://www.target.com/p/zephyr/A-1010892071?nrtv_cid=j8ng3a9igcoq0&clkid=036b6bd9Nada011f19fe539ddd35e5523&cpng=PTID3&TCID=AFL-036b6bd9Nada011f19fe539ddd35e5523-376373&afsrc=1&lnm=201333&afid=Howl": {
       "last_checked": "2026-09-11T05:17:00.399866+00:00",
       "name": "30th Celebration Battle Deck",
@@ -159435,6 +159483,14 @@
       "source_url": "https://howl.link/afhbvkd4js8cf",
       "status": "unknown"
     },
+    "https://www.target.com/p/zephyr/A-1010892074?nrtv_cid=fjhdcg7009l7g&clkid=0ba1ab6fN018111f29ca1914c5ada76b1&cpng=PTID3&TCID=AFL-0ba1ab6fN018111f29ca1914c5ada76b1-376373&afsrc=1&lnm=201333&afid=Howl": {
+      "last_checked": "2026-12-26T23:06:57.390284+00:00",
+      "name": "Pok\u00e9mon Trading Card Game: 30th Celebration Binder Collection",
+      "price": null,
+      "resolved_url": "https://www.target.com/p/zephyr/A-1010892074?nrtv_cid=fjhdcg7009l7g&clkid=0ba1ab6fN018111f29ca1914c5ada76b1&cpng=PTID3&TCID=AFL-0ba1ab6fN018111f29ca1914c5ada76b1-376373&afsrc=1&lnm=201333&afid=Howl&ref=tgt_adv_xasd0002",
+      "source_url": "https://howl.link/afhbvkd4js8cf",
+      "status": "unknown"
+    },
     "https://www.target.com/p/zephyr/A-1010892074?nrtv_cid=fkabj0uwg4a39&clkid=83172274Nb34611f1afad97f1860974d2&cpng=PTID3&TCID=AFL-83172274Nb34611f1afad97f1860974d2-376373&afsrc=1&lnm=201333&afid=Howl": {
       "last_checked": "2026-09-18T09:51:26.070386+00:00",
       "name": "30th Celebration Binder Collection",
@@ -170899,6 +170955,14 @@
       "source_url": "https://howl.link/vhesqt7wh1d7e",
       "status": "in_stock"
     },
+    "https://www.target.com/p/zephyr/A-1011407490?nrtv_cid=b9elzplepr4sr&clkid=0ba1ab6fN018111f29ca1914c5ada76b1&cpng=PTID3&TCID=AFL-0ba1ab6fN018111f29ca1914c5ada76b1-376373&afsrc=1&lnm=201333&afid=Howl": {
+      "last_checked": "2026-12-26T23:07:01.118786+00:00",
+      "name": "Pok\u00e9mon Trading Card Game: 30th Celebration Booster Bundle Box",
+      "price": null,
+      "resolved_url": "https://www.target.com/p/zephyr/A-1011407490?nrtv_cid=b9elzplepr4sr&clkid=0ba1ab6fN018111f29ca1914c5ada76b1&cpng=PTID3&TCID=AFL-0ba1ab6fN018111f29ca1914c5ada76b1-376373&afsrc=1&lnm=201333&afid=Howl&ref=tgt_adv_xasd0002",
+      "source_url": "https://howl.link/vhesqt7wh1d7e",
+      "status": "unknown"
+    },
     "https://www.target.com/p/zephyr/A-1011407490?nrtv_cid=ba5fck9atzvad&clkid=bc2fc01eNb21111f1a4e32f8bdd9c3395&cpng=PTID3&TCID=AFL-bc2fc01eNb21111f1a4e32f8bdd9c3395-376373&afsrc=1&lnm=201333&afid=Howl": {
       "last_checked": "2026-09-16T21:01:10.515434+00:00",
       "name": "Pok\u00e9mon Trading Card Game: 30th Celebration Booster Bundle Box",
@@ -180688,7 +180752,7 @@
       "title": "Pok\u00e9mon Trading Card Game Mega Evolutions 2.5 Ascended Heroes Elite Trainer"
     },
     "https://www.academy.com/p/pok-mon-trading-card-game-mega-evolutions-25-ascended-heroes-mini-tin": {
-      "last_checked": "2026-12-25T12:43:34.549062+00:00",
+      "last_checked": "2026-12-26T23:09:53.977871+00:00",
       "price": null,
       "seller": null,
       "status": "unknown",
@@ -180708,7 +180772,7 @@
       "title": "Pok\u00e9mon Trading Card Game Mega Evolutions 2.5 Ascended Heroes Premier Poster Collection"
     },
     "https://www.academy.com/p/pok-mon-trading-card-game-mega-evolutions-25-ascended-heroes-tech-sticker-collection": {
-      "last_checked": "2026-12-25T19:02:58.036501+00:00",
+      "last_checked": "2026-12-26T23:09:54.400191+00:00",
       "price": null,
       "seller": null,
       "status": "unknown",
@@ -180738,7 +180802,7 @@
       "title": "Pok\u00e9mon Trading Card Game Mega Evolutions 3 Perfect Order Check Lane Blister"
     },
     "https://www.academy.com/p/pok-mon-trading-card-game-mega-evolutions-3-perfect-order-elite-trainer": {
-      "last_checked": "2026-12-25T19:02:59.863313+00:00",
+      "last_checked": "2026-12-26T23:09:55.993557+00:00",
       "price": null,
       "seller": null,
       "status": "unknown",
@@ -180858,8 +180922,8 @@
       "title": "Pokemon Mega Evolutions 4: Chaos Rising Booster Display Pack"
     },
     "https://www.academy.com/p/pokemon-mega-evolutions-4--chaos-rising-elite-trainer-box": {
-      "last_checked": "2026-12-25T19:02:59.479212+00:00",
-      "price": null,
+      "last_checked": "2026-12-26T23:09:55.616213+00:00",
+      "price": "$54.99",
       "seller": null,
       "status": "unknown",
       "store": "Academy Sports + Outdoors",
@@ -180898,7 +180962,7 @@
       "title": "Pokemon Scarlet and Violet 8.5 Prismatic Evolutions Tech Sticker Collection"
     },
     "https://www.academy.com/p/pokemon-tcg-scarlet-violet-prismatic-evolutions-mini-tin?sku=multi": {
-      "last_checked": "2026-12-25T19:02:58.591434+00:00",
+      "last_checked": "2026-12-26T23:09:54.787090+00:00",
       "price": null,
       "seller": null,
       "status": "unknown",
@@ -180908,7 +180972,7 @@
       "title": "Pok\u00e9mon TCG: Scarlet & Violet Prismatic Evolutions Mini Tin"
     },
     "https://www.academy.com/p/pokemon-trading-card-game-mega-evolutions-3-perfect-order-booster-pack": {
-      "last_checked": "2026-12-25T19:02:59.093956+00:00",
+      "last_checked": "2026-12-26T23:09:55.097069+00:00",
       "price": null,
       "seller": null,
       "status": "unknown",
@@ -183488,9 +183552,9 @@
       "title": "$37.99 $ 37 . 99 List: $59.99 List: $59.99 $59.99"
     },
     "https://www.amazon.com/Pok%C3%A9mon-TCG-Partner-Illustration-Collection/dp/B0GW2DK37Q/ref=sr_1_6?dib=eyJ2IjoiMSJ9.NbdCdfK4MO3ndOXgwMrj7KTzRSNTb-750erhW11M9PYBf2WHv-d2Vm5ePaRjIwyZVtMYaaoExSmeLYu0t_9aY4J6v2pCGo3CaQ_DDq88RLRCBp01FG7W88ABHj5CMiNjZPvibAxZiEwHrcyov1w4BJDgPUn5Q3FiWcLICbophNeqqKlqxjPoi81sEstKIU_6YfX1mBld24JWMKbc3THvlMJFgfZGjGX4-Wrsc_lfhxwvlVttaISz1rkePY7RXvjT5ylOfBTErog-lrPtg8w-2JBa_01vJKPh7qcau3Uv9sY.2ijBdN0Mj7i53pogx1FgsylN872rd0bS30gMvXhlK_g&dib_tag=se&keywords=pokemon+tcg&qid=1787442017&sr=8-6": {
-      "last_checked": "2026-11-06T10:19:37.290467+00:00",
-      "price": "$32.54",
-      "seller": "the zard shop the zard shop sold by the zard shop",
+      "last_checked": "2026-12-26T23:10:09.921570+00:00",
+      "price": "$36.99",
+      "seller": "j & m collectibles j & m collectibles sold by j & m collectibles retur",
       "status": "in_stock",
       "store": "Amazon",
       "store_key": "amazon",
@@ -187348,8 +187412,8 @@
       "title": "(74 new offers)"
     },
     "https://www.amazon.com/dp/B0GR6TRHX6": {
-      "last_checked": "2026-11-06T10:19:31.411320+00:00",
-      "price": "$49.99",
+      "last_checked": "2026-12-26T23:10:04.816931+00:00",
+      "price": "$42.73",
       "seller": null,
       "status": "out_of_stock",
       "store": "Amazon",
@@ -191428,13 +191492,13 @@
       "title": "(76 new offers)"
     },
     "https://www.amazon.com/gp/offer-listing/B0GR6Q72ND/ref=sr_1_5_olp?keywords=pokemon+tcg&dib_tag=se&dib=eyJ2IjoiMSJ9.NbdCdfK4MO3ndOXgwMrj7KTzRSNTb-750erhW11M9PYBf2WHv-d2Vm5ePaRjIwyZVtMYaaoExSmeLYu0t_9aY4J6v2pCGo3CaQ_DDq88RLRCBp01FG7W88ABHj5CMiNjZPvibAxZiEwHrcyov1w4BJDgPUn5Q3FiWcLICbophNeqqKlqxjPoi81sEstKIU_6YfX1mBld24JWMKbc3THvlMJFgfZGjGX4-Wrsc_lfhxwvlVttaISz1rkePY7RXvjT5ylOfBTErog-lrPtg8w-2JBa_01vJKPh7qcau3Uv9sY.2ijBdN0Mj7i53pogx1FgsylN872rd0bS30gMvXhlK_g&qid=1787442017&sr=8-5": {
-      "last_checked": "2026-11-06T10:19:33.953496+00:00",
-      "price": "$47.40",
-      "seller": "j & m collectibles j & m collectibles sold by j & m collectibles retur",
+      "last_checked": "2026-12-26T23:10:07.397319+00:00",
+      "price": "$48.99",
+      "seller": null,
       "status": "in_stock",
       "store": "Amazon",
       "store_key": "amazon",
-      "third_party": true,
+      "third_party": false,
       "title": "(76 new offers)"
     },
     "https://www.amazon.com/gp/offer-listing/B0GR6Q72ND/ref=sr_1_5_olp?keywords=pokemon+tcg&dib_tag=se&dib=eyJ2IjoiMSJ9.UTmbvWsHu01ZV-WzmoLzkGzV8rELSN0qlgeekOMMKmsJY9sTY3Z_ooE9KFfFVAp7Nqd_YmsjVoOGo57ViYGGJK3YjXpvcbAOkXvZvQDeIxXLvnvCSk1siMThp0PNSVt86shuG7W_-jWmOsfaVC6ig0Z4Yw-PAu_NutTf-ELu70wVImor9uLyi-XZa8Y4x9p219GYPfVaHrvnNdc6yl4BUsUy-hpiyyjx8riNSSElya87qyjo-J7W7kPvSYTsSN6JijgfHoBz0XJo5uodlXFQ-Y6YsIfstD-KtsTu0uyL9Ec.mFjNNsYdRGKjr_BxdEwvYb6wHu4wD43KDpOi7PnGb3Y&qid=1787542334&sr=8-5": {
@@ -192268,7 +192332,7 @@
       "title": "(9 new offers)"
     },
     "https://www.gamestop.com/toys-games/trading-cards/trading-card-games?prefn1=franchise&prefv1=Pokemon&view=new&hybrid=true&srule=most-popular": {
-      "last_checked": "2026-12-26T19:54:19.201728+00:00",
+      "last_checked": "2026-12-26T23:11:43.064533+00:00",
       "price": null,
       "seller": null,
       "status": "preorder",
@@ -192278,7 +192342,7 @@
       "title": "TCG: Trading Card Games | GameStop"
     },
     "https://www.target.com/c/collectible-trading-cards-hobby-collectibles-toys/pokemon/-/N-27p31Z569t0": {
-      "last_checked": "2026-12-25T19:02:54.957844+00:00",
+      "last_checked": "2026-12-26T23:09:50.819475+00:00",
       "price": null,
       "seller": null,
       "status": "unknown",
@@ -192408,7 +192472,7 @@
       "title": "Pok\u00e9mon Trading Card Game: Mega Evolution Pitch Black Booster Bundle"
     },
     "https://www.target.com/p/pok-233-mon-trading-card-game-mega-greninja-ex-premium-collection/-/A-1011209273": {
-      "last_checked": "2026-12-25T19:02:55.486565+00:00",
+      "last_checked": "2026-12-26T23:09:51.535624+00:00",
       "price": null,
       "seller": null,
       "status": "in_stock",
@@ -192438,7 +192502,7 @@
       "title": "Pok\u00e9mon Trading Card Game: Scarlet & Violet\u2014Prismatic Evolutions Elite Trainer Box"
     },
     "https://www.target.com/p/pok-233-mon-trading-card-game-scarlet-38-violet-prismatic-evolutions-booster-bundle/-/A-93954446": {
-      "last_checked": "2026-12-25T19:02:53.456171+00:00",
+      "last_checked": "2026-12-26T23:09:49.024208+00:00",
       "price": null,
       "seller": null,
       "status": "in_stock",
@@ -192508,7 +192572,7 @@
       "title": "Pokemon Scarlet & Violet 151 | Booster Pack (10 Cards) in Acrylic Case"
     },
     "https://www.target.com/p/pokemon-tcg-scarlet-violet-prismatic-evolutions-mini-tin-glaceon/-/A-1002159033": {
-      "last_checked": "2026-12-25T19:02:52.951580+00:00",
+      "last_checked": "2026-12-26T23:09:48.380000+00:00",
       "price": null,
       "seller": null,
       "status": "in_stock",
@@ -192518,7 +192582,7 @@
       "title": "Pokemon TCG Scarlet & Violet Prismatic Evolutions Mini Tin | Glaceon"
     },
     "https://www.target.com/p/pokemon-trading-card-game-scarlet-38-violet-151-ultra-premium-collection/-/A-88897906": {
-      "last_checked": "2026-12-25T23:23:56.576575+00:00",
+      "last_checked": "2026-12-26T23:09:52.301299+00:00",
       "price": null,
       "seller": null,
       "status": "in_stock",
@@ -192528,7 +192592,7 @@
       "title": "Pok\u00e9mon Trading Card Game: Scarlet & Violet 151 Ultra-Premium Collection"
     },
     "https://www.target.com/p/pokemon-trading-card-game-scarlet-38-violet-36ct-booster-display-box/-/A-88909617": {
-      "last_checked": "2026-12-25T19:02:54.040924+00:00",
+      "last_checked": "2026-12-26T23:09:49.683265+00:00",
       "price": null,
       "seller": null,
       "status": "in_stock",
@@ -193338,7 +193402,7 @@
       "title": "Pokemon Lucario Ex & Tyranitar Ex Premium Collection"
     },
     "https://www.walmart.com/ip/Pokemon-ME1-Mega-Evolution-Lucario-Figure-Collection/17918917897?conditionGroupCode=4&classType=REGULAR": {
-      "last_checked": "2026-12-18T18:35:39.747379+00:00",
+      "last_checked": "2026-12-26T23:09:43.368879+00:00",
       "price": null,
       "seller": null,
       "status": "unknown",
@@ -193708,7 +193772,7 @@
       "title": "Pokemon TCG: 30th Celebration Poster Collection - Walmart.com"
     },
     "https://www.walmart.com/ip/Pokemon-TCG-30th-Celebration-Poster-Collection/20671207153?conditionGroupCode=4&classType=REGULAR": {
-      "last_checked": "2026-12-18T18:35:40.288033+00:00",
+      "last_checked": "2026-12-26T23:09:43.753796+00:00",
       "price": null,
       "seller": null,
       "status": "unknown",
@@ -193868,7 +193932,7 @@
       "title": "Pokemon Trading Card Games Chaos Rising 3-Pack Blister - Walmart.com"
     },
     "https://www.walmart.com/ip/Pokemon-TCG-Mega-Evolution-Chaos-Rising-3-Pack-Blister-1-Foil-Promo-Card-3-Booster-Packs/19939024730?conditionGroupCode=4&classType=REGULAR": {
-      "last_checked": "2026-12-18T18:35:41.024031+00:00",
+      "last_checked": "2026-12-26T23:09:44.229004+00:00",
       "price": null,
       "seller": null,
       "status": "unknown",
@@ -194178,7 +194242,7 @@
       "title": "Pok\u00e9mon Trading Card Games Scarlet & Violet 3.5 151 Booster Bundle - Walmart.com"
     },
     "https://www.walmart.com/ip/Pokemon-Trading-Card-Games-Scarlet-Violet-3-5-151-Booster-Bundle-with-6-Booster-Card-Packs/1160437186?conditionGroupCode=4&classType=VARIANT": {
-      "last_checked": "2026-12-18T18:35:40.001331+00:00",
+      "last_checked": "2026-12-26T23:09:43.571674+00:00",
       "price": null,
       "seller": null,
       "status": "unknown",
@@ -194308,7 +194372,7 @@
       "title": "Pokemon Trading Card Game Mega Evolutions Booster Bundle"
     },
     "https://www.walmart.com/search?q=pokemon+booster+bundle": {
-      "last_checked": "2026-12-18T18:35:41.309676+00:00",
+      "last_checked": "2026-12-26T23:09:44.405442+00:00",
       "price": null,
       "seller": null,
       "status": "unknown",
@@ -194358,7 +194422,7 @@
       "title": "Card Game Case Holder EVA Hard Storage Organizer Compatible with Pokemon TCG UNO Phase 10 6\" L x 4\" W x 2\" H"
     },
     "https://www.walmart.com/sp/track?bt=1&eventST=click&plmt=sp-browse-middle~desktop~primary-primary&pos=1&tax=5967908_9807313_4252400&rdf=1&rd=https%3A%2F%2Fwww.walmart.com%2Fip%2FTop-Class-Cards-Mega-Pack-2-Factory-Sealed-Booster-Packs-1-Guaranteed-Mega-ex-Pokemon%2F20226855448%3FconditionGroupCode%3D4%26classType%3DREGULAR%26adsRedirect%3Dtrue&adUid=85ccf522-0599-4bdd-b33c-e5890be46abc&mloc=sp-browse-middle&pltfm=desktop&pgId=5967908_9807313_4252400&pt=browse&spQs=z7KWoKZ0r9YY_h4OOXd7irx_wgRJfJy6Upmhb1HH_yhY6AXIFzrQk_arReKodBasT6uh7go0BQVDqGKwaTvdwsIbiiaqxE4ExGstX7-inYQ-urbSpS6SlJkVslW5i5zJTM2X92fat4WkE6FXVo7LnAxLU3G6fXvFcXLYMhjo7ekrP3tiTy_iOTWA3rtzS2zdmXRWxYoO21s4yKNCWmwd4uvIPKznhQcsltOMxFdAULvnhQS3cihoQMn_ZY_QJdKnJYJllpNlSQFY2QpOZW4Ccw&storeId=5766&specificity=&specificityScore=&couponState=na&bkt=ace1_default%7Cace2_default%7Cace3_default%7Cbb_1_14514%7Cbb_2_14537%7Cbb_5_14544%7Csearch_iro%7Csearch_substitute_stack_l2_with_gemini_redo&conditionGroupCode=4&classType=REGULAR": {
-      "last_checked": "2026-12-18T18:35:40.472217+00:00",
+      "last_checked": "2026-12-26T23:09:43.929174+00:00",
       "price": null,
       "seller": null,
       "status": "unknown",
